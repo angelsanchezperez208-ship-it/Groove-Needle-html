@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="./img/pngtree-vinyl-record-with-blank-label---clipart-illustration-png-image_13456951.png" type="image/png">
+    <title>Groove & Needle | Vinyl Shop</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="./CSS/misEstilos.css">
+    
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-retro-cyan py-3 shadow-lg">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="./img/pngtree-vinyl-record-with-blank-label---clipart-illustration-png-image_13456951.png" alt="Logo" width="50" class="me-2 rounded-circle border border-dark"> 
+                <span class="retro-title-header">Groove & Needle</span>
+            </a>
+            
+            <form id="frmBuscar" class="d-flex search-box">
+                <input class="form-control me-2 border-dark" type="text" id="busqueda" placeholder="Buscar álbum o artista...">
+                <button class="btn btn-dark" type="submit">
+                    <i class="fa-solid fa-magnifying-glass text-cyan"></i>
+                </button>
+            </form>
+        </div>
+    </nav>
+
+        <div class="container my-5">
+            <div id="galeria-vinilos" class="row row-cols-1 row-cols-md-3 g-4">
+                </div>
+        </div>
+
+    <div class="container my-5 pb-5 border-top border-secondary pt-5">
+            <h3 class="retro-title text-center mb-4" style="color: var(--neon-cyan); text-shadow: 0 0 10px var(--neon-cyan);">¿Buscas un vinilo en especial?</h3>
+            
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <form id="frmContacto" class="bg-black p-4 rounded border border-magenta shadow-lg">
+                        <div class="mb-3">
+                            <label class="form-label text-white">Tu Nombre</label>
+                            <input type="text" class="form-control bg-dark text-white border-secondary" placeholder="Ej. Gustavo Cerati" pattern="[A-Za-zÀ-ÿ\s]+" title="Por favor, ingresa solo letras." required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label text-white">Tu Correo</label>
+                            <input type="email" class="form-control bg-dark text-white border-secondary" placeholder="correo@ejemplo.com" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label text-white">Mensaje / Álbum que buscas</label>
+                            <textarea class="form-control bg-dark text-white border-secondary" rows="3" placeholder="Me interesa conseguir el disco de..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-dark w-100 border-cyan text-highlight fw-bold" style="color: var(--neon-cyan);">ENVIAR MENSAJE</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="modalVinilo" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-xl modal-dialog-centered">
+                <div class="modal-content bg-dark text-white border-magenta">
+                    <div id="modalCuerpo" class="modal-body">
+                        </div>
+                </div>
+            </div>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="./script.js"></script>
+</body>
+</html>
